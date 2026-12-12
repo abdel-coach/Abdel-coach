@@ -48,7 +48,7 @@ function doPost(e) {
     subject: '🔔 Nuevo cliente en tu web: ' + d.nombre,
     htmlBody:
       '<h2>' + esc(d.nombre) + ' quiere información</h2>' +
-      '<p><b>Teléfono:</b> ' + esc(d.telefono) + '<br>' +
+      '<p><b>Teléfono:</b> ' + esc(d.telefono.replace(/^'/, '')) + '<br>' +
       '<b>Email:</b> ' + esc(d.email || '—') + '<br>' +
       '<b>Objetivo:</b> ' + esc(d.objetivo) + '<br>' +
       '<b>Test:</b> ' + esc(d.test || 'No lo hizo') + '<br>' +
